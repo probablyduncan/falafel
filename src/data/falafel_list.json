@@ -3,7 +3,7 @@
   "description": "All of the falafel wraps I have loved. Each is rated on a scale of one (bad) to five (good).",
   "icon": "🧆",
   "googleMapsUri": "https://www.google.com/maps/placelists/list/44mcllfeROZvxnmw4BonXg",
-  "length": 99,
+  "length": 100,
   "entries": {
     "1771501038": {
       "cacheKey": "1771501038",
@@ -70,8 +70,8 @@
       "atprotoKey": "3mpqitddtoi22",
       "name": "Ali Baba Kebab House London",
       "review": "I went here one night and an old man tried to pay for my falafel wrap. This was ~2 min after he watched me order and pay for it myself. Maybe he just forgot? He was guessing the ages of everyone that came in and he was always about 10 years too young, which people liked. The falafel was pretty good. Five stars.",
-      "lat": 51.550418699999994,
-      "lng": -0.0750212,
+      "lat": 51.5504378,
+      "lng": -0.075043,
       "placeId": "places/ChIJUU3MQYwcdkgRzZs6B80P60c",
       "dateUpdated": "2026-02-19T13:42:10.000Z",
       "dateSaved": "2026-02-19T13:41:50.000Z",
@@ -1489,6 +1489,21 @@
       "address": "Union St, London",
       "placeId": "places/ChIJw-OXImAFdkgRPqaLJAUjJec",
       "googleMapsUri": "https://maps.google.com/?cid=16655757301894587966&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    },
+    "1796373201": {
+      "cacheKey": "1796373201",
+      "atprotoKey": "3n43564vuhq2m",
+      "name": "Kuumba du Falafel",
+      "review": "Here is a list of some things you can eat in Japan: ramen, gyoza, soba, udon, sushi, sashimi, maki, nigiri, onigiri, okonomiyaki, tamagoyaki, yakisoba, yakiudon, yakitori, katsu curry, katsu-don, unagi-don, hōtō, mochi, daifuku, and kakigōri.\n\nBut what if you have a falafel map? You’ll have to tear yourself away for an afternoon and go to Kuumba du Falafel. You’ll have to take your wrap to Nabeshima Shōtō park and sit in front of a Perfect Days toilet and listen to the children chase each other around the playground in the winter dusk and think about all the other foods you could be eating. No regrets. No complaints. Wonderful falafel. Five stars.",
+      "lat": 35.6571514,
+      "lng": 139.69078,
+      "dateUpdated": "2026-12-07T10:32:45.000Z",
+      "dateSaved": "2026-12-04T08:33:21.000Z",
+      "dateEaten": null,
+      "dateEatenText": null,
+      "address": "23-1 Shinsenchō, Shibuya",
+      "placeId": "places/ChIJg_-6NlXzGGARUOHe7asqSYM",
+      "googleMapsUri": "https://maps.google.com/?cid=9460139410187018576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
     }
   }
 }
