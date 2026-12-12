@@ -3,7 +3,7 @@
   "description": "All of the falafel wraps I have loved. Each is rated on a scale of one (bad) to five (good).",
   "icon": "🧆",
   "googleMapsUri": "https://www.google.com/maps/placelists/list/44mcllfeROZvxnmw4BonXg",
-  "length": 100,
+  "length": 101,
   "entries": {
     "1771501038": {
       "cacheKey": "1771501038",
@@ -1504,6 +1504,21 @@
       "address": "23-1 Shinsenchō, Shibuya",
       "placeId": "places/ChIJg_-6NlXzGGARUOHe7asqSYM",
       "googleMapsUri": "https://maps.google.com/?cid=9460139410187018576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    },
+    "1796995091": {
+      "cacheKey": "1796995091",
+      "atprotoKey": "3n4hxnuuxni26",
+      "name": "We Love Falafel",
+      "review": "It’s true. We do. Five stars.",
+      "lat": 50.827410799999996,
+      "lng": -0.13767,
+      "dateUpdated": "2026-12-11T13:42:39.000Z",
+      "dateSaved": "2026-12-11T13:18:11.000Z",
+      "dateEaten": null,
+      "dateEatenText": null,
+      "address": "37 Sydney St, Brighton and Hove, Brighton",
+      "placeId": "places/ChIJXz9NgHWFdUgRVxjVtcRHkLU",
+      "googleMapsUri": "https://maps.google.com/?cid=13083035827701094487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
     }
   }
 }
